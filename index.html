@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Generador de Firmas</title>
+    <script src="script.js" defer></script>
+
+    <style>
+      body {
+        font-family: Inter, Arial, sans-serif;
+        background: #f5f7f6;
+        margin: 0;
+        padding: 0;
+      }
+
+      .container {
+        max-width: 500px;
+        margin: 60px auto;
+        background: #ffffff;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+      }
+
+      h2 {
+        text-align: center;
+        color: #0c201c;
+        margin-bottom: 25px;
+      }
+
+      input,
+      select {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 12px;
+        border: 1px solid #dcdcdc;
+        border-radius: 8px;
+        font-size: 14px;
+        outline: none;
+      }
+
+      input:focus,
+      select:focus {
+        border-color: #0c201c;
+      }
+
+      button {
+        width: 100%;
+        padding: 12px;
+        background: #0c201c;
+        color: #ffffff;
+        border: none;
+        border-radius: 8px;
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      button:hover {
+        background: #164f45;
+      }
+
+      h3 {
+        margin-top: 30px;
+        color: #0c201c;
+        font-size: 16px;
+      }
+
+      #resultado {
+        margin-top: 15px;
+        padding: 15px;
+        border: 1px dashed #cccccc;
+        border-radius: 8px;
+        background: #fafafa;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h2>Generador de Firma CCI</h2>
+
+      <input type="text" id="dni" placeholder="Ingrese DNI" />
+      <input type="text" id="area" placeholder="Área si no está en planilla" />
+
+      <select id="plantilla">
+        <option value="rebrandingcci.html">Rebranding</option>
+        <option value="cprdfirma.html">CPRD</option>
+        <option value="cobrandinghub.html">Hub</option>
+      </select>
+
+      <button onclick="generarFirma()">Generar Firma</button>
+
+      <h3>Resultado:</h3>
+      <div id="resultado"></div>
+    </div>
+  </body>
+</html>
